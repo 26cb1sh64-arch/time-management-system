@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feedback | Time Management</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Time Management</h1>
+<button id="menuBtn">Menu</button>
+<nav><ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="techniques.html">Techniques</a></li>
+<li><a href="timer.html">Timer</a></li>
+<li><a href="planner.html">Planner</a></li>
+<li><a href="tips.html">Tips</a></li>
+<li><a href="guidelines.html">Guidelines</a></li>
+<li><a href="contact.html" class="active">Feedback</a></li>
+</ul></nav><button id="themeBtn">Dark/Light</button></header>
+<main>
+<h2>Feedback Form</h2>
+<form id="contactForm" novalidate>
+<label>Name<input id="name"><span class="error" id="nameErr"></span></label>
+<label>Email<input id="email" type="email"><span class="error" id="emailErr"></span></label>
+<label>Mobile<input id="phone"><span class="error" id="phoneErr"></span></label>
+<label>Message<textarea id="msg" rows="4"></textarea><span class="error" id="msgErr"></span></label>
+<button type="submit">Submit</button>
+<p id="thanks"></p>
+</form>
+</main>
+<footer><p>&copy; 2026 Time Management Education Website | Shashikant Tripathi, MITS-DU Gwalior</p></footer>
+<script src="script.js"></script></body></html>

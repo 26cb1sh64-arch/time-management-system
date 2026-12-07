@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planner | Time Management</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Time Management</h1>
+<button id="menuBtn">Menu</button>
+<nav><ul>
+<li><a href="home.html">Home</a></li>
+<li><a href="techniques.html">Techniques</a></li>
+<li><a href="timer.html">Timer</a></li>
+<li><a href="planner.html" class="active">Planner</a></li>
+<li><a href="tips.html">Tips</a></li>
+<li><a href="guidelines.html">Guidelines</a></li>
+<li><a href="contact.html">Feedback</a></li>
+</ul></nav><button id="themeBtn">Dark/Light</button></header>
+<main>
+<h2>Daily Planner</h2>
+<div class="box">
+<form id="taskForm" novalidate>
+<label>Task<input id="taskName" placeholder="e.g. Revise HTML"><span class="error" id="taskErr"></span></label>
+<button type="submit">Add Task</button>
+</form>
+</div>
+<div class="box">
+<h3>My Tasks</h3>
+<ul id="taskList"></ul>
+<p id="taskCount"></p>
+</div>
+</main>
+<footer><p>&copy; 2026 Time Management Education Website | Shashikant Tripathi, MITS-DU Gwalior</p></footer>
+<script src="script.js"></script></body></html>

@@ -1,0 +1,19 @@
+*{box-sizing:border-box}
+body{margin:0;background:#e9edf2;font-family:Arial,Helvetica,sans-serif;color:#000;line-height:1.35}
+.page{max-width:794px;min-height:1123px;margin:20px auto;background:#fff;padding:56px 40px 40px;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.inst h1{font-size:1.05rem;font-weight:500;margin:0 0 4px}
+.inst p{margin:0;font-size:.75rem}
+.logo{display:block;width:210px;max-width:60%;margin:50px auto 40px}
+.course h2{margin:0 0 14px;font-size:1.05rem;font-weight:500;color:#3a5f98}
+.degree{margin-top:22px}
+.degree p{margin:0 0 12px;font-size:.8rem}
+.block{margin-top:38px}
+.block p{margin:0 0 10px;font-size:.85rem}
+.mentor{margin-top:40px}
+.mentor p{margin:0;font-size:.85rem}
+.centre{margin-top:60px}
+.centre p{margin:0 0 8px;font-size:.75rem}
+.enter{display:inline-block;margin-top:40px;padding:10px 22px;background:#0b5ed7;color:#fff;text-decoration:none;border-radius:6px;font-size:.95rem}
+.enter:hover{background:#0a4fb4}
+@media print{.enter{display:none}body{background:#fff}.page{box-shadow:none;margin:0}}
+@media(max-width:600px){.page{margin:0;padding:32px 16px}}

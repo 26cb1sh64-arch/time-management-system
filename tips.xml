@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tips>
+  <tip id="T1"><title>Plan the night before</title><category>Planning</category><time>10 min</time><text>Write tomorrow's top 3 tasks before sleeping so you start without thinking.</text></tip>
+  <tip id="T2"><title>Pomodoro sprints</title><category>Focus</category><time>25 min</time><text>Work for 25 minutes, then rest for 5. Repeat four times and take a long break.</text></tip>
+  <tip id="T3"><title>Eat the frog</title><category>Habits</category><time>30 min</time><text>Do your hardest task first while your energy is high.</text></tip>
+  <tip id="T4"><title>Active revision</title><category>Study</category><time>45 min</time><text>Test yourself with questions instead of only re-reading notes.</text></tip>
+  <tip id="T5"><title>Weekly review</title><category>Planning</category><time>20 min</time><text>Every Sunday check what was finished and plan the next week.</text></tip>
+  <tip id="T6"><title>Phone away</title><category>Focus</category><time>5 min</time><text>Keep your phone in another room during deep study time.</text></tip>
+  <tip id="T7"><title>Fixed sleep time</title><category>Habits</category><time>8 hrs</time><text>A regular sleep schedule improves memory and concentration.</text></tip>
+</tips>
